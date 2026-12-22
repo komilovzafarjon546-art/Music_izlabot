@@ -6,7 +6,7 @@ from aiogram.types import Message
 
 TOKEN = os.getenv("BOT_TOKEN")
 
-dp = Dispatcher()
+dp = Dispatcher(9164660899:AAE32Pgct8PYJYAkrWIFeI_N68lIfyDr45w)
 
 
 @dp.message(CommandStart())
